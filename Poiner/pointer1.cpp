@@ -1,8 +1,11 @@
 #include<bits/stdc++.h>
 using namespace std;
-int mian()
-{   
-    cout<<"This is everything about the pointer in the C++."<<endl;
-    
+int main()
+{
+cout<<"This is called the pointer in the C++ : "<<endl;
+int *ptr ;
+int number = 90;
+ptr = &number;
+cout<< *ptr<<endl;
     return 0;
 }
